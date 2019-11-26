@@ -3,9 +3,9 @@ This aims to solve a lot of quality of life issues with docker based development
 
 **Sample docker file**
  
-[Dockerfile](https://gist.github.com/rwilliams/d8fe29e5e39494272cc8b93cf625b4e7) JRuby theine client ruby 
+[Dockerfile](https://gist.github.com/rwilliams/d8fe29e5e39494272cc8b93cf625b4e7) JRuby theine client 
 
-[Dockerfile](https://gist.github.com/rwilliams/97fd8802133289c4cb70c4a3de0c8a81) Ruby theine client ruby
+[Dockerfile](https://gist.github.com/rwilliams/97fd8802133289c4cb70c4a3de0c8a81) Ruby theine client
  - this has user permissions setup for
    [linux](https://vsupalov.com/docker-shared-permissions/), if you're
    using mac or widows just ditch all the user/group stuff and stick
