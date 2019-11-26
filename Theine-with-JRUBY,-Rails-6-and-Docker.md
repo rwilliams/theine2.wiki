@@ -1,5 +1,5 @@
 
-This aims to solve a lot of quality of life issues with docker based development and jruby development. Theine can run with a jruby client or an MRI client which significantly decreases load times. You may run into some issues with gem compatibility, also the theine worker process seems to hang occasionally using the MRI client. I was able to run migrations and simple rake tasks with the MRI client even though the app uses `activerecord-jdbcpostgresql-adapter`
+This aims to solve a lot of quality of life issues with docker based development and jruby development. Theine can run with a jruby client or an MRI client which significantly decreases load times. You may run into some issues with gem compatibility, also the theine worker process seems to hang occasionally using the MRI client. I was able to run migrations with the MRI client even though the app uses `activerecord-jdbcpostgresql-adapter`
 
 **Sample docker file**
  
