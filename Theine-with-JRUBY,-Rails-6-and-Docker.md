@@ -1,7 +1,9 @@
 
 This aims to solve a lot of quality of life issues with docker based development and jruby development.
 
-**Sample docker file** 
+**Sample docker file**
+ 
+[Dockerfile](https://gist.github.com/rwilliams/d8fe29e5e39494272cc8b93cf625b4e7) 
  - this has user permissions setup for
    [linux](https://vsupalov.com/docker-shared-permissions/), if you're
    using mac or widows just ditch all the user/group stuff and stick
@@ -10,7 +12,6 @@ This aims to solve a lot of quality of life issues with docker based development
    That way we don't have to rebuild when gems are added.
  - see [this](https://anonoz.github.io/tech/2019/03/10/rails-docker-compose-yml.html) for more detail.
 
-[Dockerfile](https://gist.github.com/rwilliams/d8fe29e5e39494272cc8b93cf625b4e7) 
  - Note we install screen, tmux and git.
  - screen is required for Theine.
  - Tmux is used because Theine doesn't have a detach option.
