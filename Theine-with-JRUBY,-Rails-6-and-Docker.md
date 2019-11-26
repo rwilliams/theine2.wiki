@@ -13,7 +13,7 @@ This aims to solve a lot of quality of life issues with docker based development
  - Also note that we're not installing our gems when we build the image.
    That way we don't have to rebuild when gems are added. see [this](https://anonoz.github.io/tech/2019/03/10/rails-docker-compose-yml.html) for more detail.
 
- - Note we install screen, tmux and git.
+ - Note we install the screen, tmux and git packes (and libreadline-dev zlib1g-dev if using MRI).
  - screen is required for Theine.
  - Tmux is used because Theine doesn't have a detach option.
  - git because the patched version of [Theine](https://github.com/rwilliams/theine) is only currently available via a git repo and for rbenv if using the MRI client.
