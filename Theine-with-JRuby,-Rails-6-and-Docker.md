@@ -32,7 +32,7 @@ Just copy this to the root of your app. You'll run it when you run bash in your 
 
 
 **Setup**
- - Make sure to add  `gem 'theine', :git => "https://github.com/rwilliams/theine.git"` to your gemfile in the development group.
+ - Make sure to add  `gem 'theine2'` to your gemfile in the development group.
  - Build your image `docker-compose build web`
  - Install gems `docker-compose run web bundle`
  - To use Theine you want to run bash on your web service. `docker-compose run bash`
