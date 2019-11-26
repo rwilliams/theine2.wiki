@@ -1,5 +1,5 @@
 
-This aims to solve a lot of quality of life issues with docker based development and jruby development. Theine can run with a jruby client or an Ruby client which significantly decreases load times.
+This aims to solve a lot of quality of life issues with docker based development and jruby development. Theine can run with a jruby client or a Ruby client which significantly decreases load times.
 
 **Sample docker file**
  
