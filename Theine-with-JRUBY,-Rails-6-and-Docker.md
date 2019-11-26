@@ -15,7 +15,7 @@ This aims to solve a lot of quality of life issues with docker based development
 
  - Note we install the screen, tmux and git packes (and libreadline-dev zlib1g-dev if using MRI).
  - screen is required for Theine.
- - Tmux is used because Theine doesn't have a detach option. We could use `theine_server &` but it still sends output to the console occasionaly which can be annoying.
+ - tmux is used because Theine doesn't have a detach option. We could use `theine_server &` but it still sends output to the console occasionally which can be annoying.
  - git because the patched version of [Theine](https://github.com/rwilliams/theine) is only currently available via a git repo and for rbenv if using the MRI client.
 
 **Sample Docker Compose**
