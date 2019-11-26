@@ -1,9 +1,11 @@
 
-This aims to solve a lot of quality of life issues with docker based development and jruby development.
+This aims to solve a lot of quality of life issues with docker based development and jruby development. Theine can run with a jruby client or an MRI client which significantly decreases load times. You may run into some issues with gem compatibility, also the theine worker process seems to hang occasionally using the MRI client. I was able to run migrations and simple rake tasks with the MRI client even though the app uses `activerecord-jdbcpostgresql-adapter`
 
 **Sample docker file**
  
-[Dockerfile](https://gist.github.com/rwilliams/d8fe29e5e39494272cc8b93cf625b4e7) 
+[Dockerfile](https://gist.github.com/rwilliams/d8fe29e5e39494272cc8b93cf625b4e7) JRUBY theine client ruby 
+
+[Dockerfile](https://gist.github.com/rwilliams/97fd8802133289c4cb70c4a3de0c8a81) MRI theine client ruby
  - this has user permissions setup for
    [linux](https://vsupalov.com/docker-shared-permissions/), if you're
    using mac or widows just ditch all the user/group stuff and stick
@@ -22,7 +24,11 @@ This aims to solve a lot of quality of life issues with docker based development
 
 **Theine Server Script**
 
-[ts.sh](https://gist.github.com/rwilliams/c0305f3c86869043e562f087018f3bf3) Just copy this to the root of your app. You'll run it when you run bash in your docker container. I couldn't get tmux to respect the user PATH so I had to reset it inside the tmux session. There is probably a much better way to do this.
+[ts.sh](https://gist.github.com/rwilliams/c0305f3c86869043e562f087018f3bf3) JRUBY theine client ruby
+
+[ts.sh](https://gist.github.com/rwilliams/6eaf4c9a511834073fc5017cc4ed2cf5) MRI theine client ruby 
+
+Just copy this to the root of your app. You'll run it when you run bash in your docker container. I couldn't get tmux to respect the user PATH so I had to reset it inside the tmux session. There is probably a much better way to do this.
 
 
 **Setup**
@@ -42,7 +48,7 @@ This aims to solve a lot of quality of life issues with docker based development
 
 **Sample Performance**
 
-`time theine routes`
+`time theine routes` - jruby theine Client
 
 > real    0m7.702s
  
@@ -52,13 +58,23 @@ This aims to solve a lot of quality of life issues with docker based development
      
 **vs**
 
-`time rails routes`
+`time rails routes` - native ruby no theine
 
 > real    0m24.904s
  
 > user    1m25.817s
  
 > sys     0m6.146s
+
+**vs**
+
+`time theine routes` - MRI theine Client
+
+> real    0m1.854s
+
+> user    1m25.364s
+
+> sys     0m9.491s 
 
 
 
