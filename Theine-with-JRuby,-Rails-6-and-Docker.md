@@ -1,5 +1,4 @@
-
-This aims to solve a lot of quality of life issues with docker based development and jruby development. Theine can run with a jruby client or a Ruby client which significantly decreases load times.
+Theine can run with a jruby client or a Ruby client which significantly decreases load times.
 
 **Sample docker file**
  
@@ -16,7 +15,7 @@ This aims to solve a lot of quality of life issues with docker based development
  - Note we install the screen, tmux and git packages (and libreadline-dev zlib1g-dev if using Ruby).
  - screen is required for Theine.
  - tmux is used because Theine doesn't have a detach option. We could use `theine_server &` but it still sends output to the console occasionally which can be annoying.
- - git because the patched version of [Theine](https://github.com/rwilliams/theine) is only currently available via a git repo and for rbenv if using the Ruby client.
+ - git because the patched version of [Theine](https://github.com/rwilliams/theine2) is only currently available via a git repo and for rbenv if using the Ruby client.
 
 **Sample Docker Compose**
 
