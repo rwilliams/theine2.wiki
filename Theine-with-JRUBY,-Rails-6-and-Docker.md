@@ -42,7 +42,7 @@ Just copy this to the root of your app. You'll run it when you run bash in your 
  - `theine` will basically replace your `rails` command. So rails routes
    becomes `theine routes`.
  - Migrations would be `theine db:migrate` etc.
- - You can probably run your web server like normal with `docker-compose
+ - You should run your web server like normal with `docker-compose
    up` but you'll want to use theine for migrations/consoles/rake tasks
    etc
 
