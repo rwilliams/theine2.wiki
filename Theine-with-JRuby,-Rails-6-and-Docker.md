@@ -1,3 +1,5 @@
+Updated version [here](https://theine2.readthedocs.io/en/latest/docker_workflow.html#docker-workflow) 
+
 Theine can run with a jruby client or a Ruby client which significantly decreases load times.
 
 **Sample docker file**
