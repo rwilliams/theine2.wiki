@@ -1,4 +1,8 @@
-Updated version [here](https://theine2.readthedocs.io/en/latest/docker_workflow.html#docker-workflow) 
+Please use the updated version [here](https://theine2.readthedocs.io/en/latest/docker_workflow.html#docker-workflow) 
+
+
+***
+
 
 Theine can run with a jruby client or a Ruby client which significantly decreases load times.
 
@@ -76,6 +80,8 @@ Just copy this to the root of your app. You'll run it when you run bash in your 
 > user    1m25.364s
 
 > sys     0m9.491s 
+
+
 
 
 
