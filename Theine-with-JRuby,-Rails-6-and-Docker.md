@@ -34,7 +34,7 @@ Just copy this to the root of your app. You'll run it when you run bash in your 
  - Make sure to add  `gem 'theine2'` to your gemfile in the development group.
  - Build your image `docker-compose build web`
  - Install gems `docker-compose run web bundle`
- - To use Theine you want to run bash on your web service. `docker-compose run bash`
+ - To use Theine you want to run bash on your web service. `docker-compose run web bash`
  - Run the theine server `./ts.sh` - This creates a detached tmux instance and starts the theine_server there
  
 **Start [using](https://github.com/mrbrdo/theine/blob/master/README.rdoc#using) Theine** 
